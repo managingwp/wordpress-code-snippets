@@ -13,7 +13,7 @@ mu-plugin, a plugin, or an entry in any snippet manager. Start with
 read [the header contract](./reference/snippet-headers.md) if you are adding one.
 
 <!-- BEGIN GENERATED: catalogue -->
-50 snippets in 21 categories. Each page lists the version, type and status, and links
+51 snippets in 21 categories. Each page lists the version, type and status, and links
 to the source file.
 
 ### ACF
@@ -66,6 +66,7 @@ to the source file.
 
 | Snippet | Version | Type | Status |
 | ------- | ------- | ---- | ------ |
+| [background-update-checks.php](./snippets/core/background-update-checks.md) | 1.0.0 | mu-plugin | :question: |
 | [Block HTTP Requests to a list of URLs](./snippets/core/block-http-requests.md) | 0.1.0 | snippet | :white_check_mark: |
 | [enable-core-updates-version-control.php](./snippets/core/enable-core-updates-version-control.md) | 1.0.0 | mu-plugin | :white_check_mark: |
 

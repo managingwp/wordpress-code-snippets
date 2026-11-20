@@ -5,7 +5,7 @@ A collection of WordPress PHP snippets, documented one page at a time.
 **Docs:** https://managingwp.github.io/wordpress-code-snippets/
 
 <!-- BEGIN docs-index -->
-50 snippets in 21 categories, one page each.
+51 snippets in 21 categories, one page each.
 
 | Section | Where |
 | ------- | ----- |

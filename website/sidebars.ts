@@ -17,7 +17,7 @@ const sidebars: SidebarsConfig = {
     {type: 'category', label: 'Blocks', items: ['snippets/blocks/email-subscribe-redirect-block', 'snippets/blocks/footer-navigation']},
     {type: 'category', label: 'BuddyBoss', items: ['snippets/buddyboss/bbp-wpal-filters']},
     {type: 'category', label: 'Caching', items: ['snippets/caching/disable-lscache-notice', 'snippets/caching/disable-plugin-updates', 'snippets/caching/disable-wp-rocket-lscache', 'snippets/caching/disable-wp-rocket-preload', 'snippets/caching/nginx-gravity-forms-stripe-cache-exclude', 'snippets/caching/nginx-helper-purge-schedule']},
-    {type: 'category', label: 'Core', items: ['snippets/core/block-http-requests', 'snippets/core/enable-core-updates-version-control']},
+    {type: 'category', label: 'Core', items: ['snippets/core/background-update-checks', 'snippets/core/block-http-requests', 'snippets/core/enable-core-updates-version-control']},
     {type: 'category', label: 'Debug', items: ['snippets/debug/log-hook-calls', 'snippets/debug/php-memory', 'snippets/debug/show-browser-cookies', 'snippets/debug/show-logs-admin', 'snippets/debug/show-server-ip-admin', 'snippets/debug/wp-redirect-log']},
     {type: 'category', label: 'Development', items: ['snippets/development/staging-environment']},
     {type: 'category', label: 'General', items: ['snippets/general/qr-code-page-link', 'snippets/general/updated-content']},
